@@ -33,10 +33,27 @@ Transcribes one student's grade for a particular assignment
 Force:  will generate a folder in the handin-server if necessary, and will transcribe the grade even if student has not submitted anything.
 
 #### `appeal`
-Retrieves the most recent submission for this assignment for the given student.  This gathers directly from the handin-server and places the .rkt file in ~/spring15/appeals.  
+**`appeal a1 projanen`**
+Retrieves the most recent submission for this assignment for the given student.  This gathers directly from the handin-server and places the .rkt file in `~/spring15/appeals`.  
 
-* print
+#### `print`
+Utilty for printing all the specified .pdf files in Lindley Hall.  It indirectly uses the pairup rosters to divide the work by section, using the one which was in effect at the time of assignment submission.
 
+**`print a2 B`**
+Print all a2 .pdf files for users in B lab to the printer in LH201.
+
+**`print a1 F 330`**
+Print a1 for F lab to the printer in LH330.
+
+**`print a2 B 330-2`**
+Print a2 for B lab to the second printer in the LH330 suite.
+
+**`print a2 projanen`**
+
+**`print a2 projanen 330`**
+
+**`print a2 projanen 330-1`**
+As above but will only print for one specified user.
 
 ### Advanced Use
 These are intended only for cron jobs or for correcting mistakes.
