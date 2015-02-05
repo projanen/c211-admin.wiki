@@ -1,12 +1,12 @@
 Welcome to the c211-admin wiki!
 
-## Script Reference
+# Script Reference
 
 All scripts use absolute pathnames for all important files.  So your current directory does not matter when running these.
 
-### Individual use
+## Individual use
 
-#### `make-csv`
+### `make-csv`
 Creates .csv files for your lab sections.  These are generated directly from your current pairup rosters.  So make sure your pairup roster is up to date before running this script.  All students get a default grade of Z.  In order to protect these master copies of grades, this script will not overwrite an existing .csv file.  If you want to regenerate one, you must manually delete the .csv file first.
 
 **`make-csv lab2 D`**
@@ -15,7 +15,7 @@ Designed for lab use.  Run this script after you confirm your pairup roster and 
 **`make-csv a1 all`**
 Designed for graders.  Will create all .csv files for a single assignment, one per lab section.  Before running, please try to fix any roster errors highlighted by the output of the distribute script.
 
-#### `grade`
+### `grade`
 Creates the individual grade files in the handin-server.  Transcribes grades from the .csv files.  Skips Z grades.  Will overwrite an older grade in the handin-server.  So this is also useful for the appeal process.  It can be run multiple times on the same student or lab section.
 
 This script, by default, will not create a grade file for a student who has not submitted anything.  See `-f` option.
@@ -32,11 +32,11 @@ Transcribes one student's grade for a particular assignment
 **`grade a1 projanen -f`**
 Force:  will generate a folder in the handin-server if necessary, and will transcribe the grade even if student has not submitted anything.
 
-#### `appeal`
+### `appeal`
 **`appeal a1 projanen`**
 Retrieves the most recent submission for this assignment for the given student.  This gathers directly from the handin-server and places the .rkt file in `~/spring15/appeals`.  
 
-#### `print`
+### `print`
 Utilty for printing all the specified .pdf files in Lindley Hall.  It indirectly uses the pairup rosters to divide the work by section, using the one which was in effect at the time of assignment submission.
 
 **`print a2 B`**
