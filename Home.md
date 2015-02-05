@@ -55,6 +55,9 @@ Print a2 for B lab to the second printer in the LH330 suite.
 **`print a2 projanen 330-1`**
 As above but will only print for one specified user.
 
+## More Explanation
+We need to explain what the output of distribute means, and what needs to be done in response to it.
+
 ## Advanced Use
 These are intended only for cron jobs and for correcting mistakes.
 
