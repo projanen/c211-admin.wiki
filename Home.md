@@ -55,8 +55,8 @@ Print a2 for B lab to the second printer in the LH330 suite.
 **`print a2 projanen 330-1`**
 As above but will only print for one specified user.
 
-### Advanced Use
-These are intended only for cron jobs or for correcting mistakes.
+## Advanced Use
+These are intended only for cron jobs and for correcting mistakes.
 
 _Don't use these_
 
@@ -64,7 +64,7 @@ _Don't use these_
 * distribute
 * collect-and-distribute
 
-### Other
+## Other
 These are old or one-off scripts
 
 * attempts-only
