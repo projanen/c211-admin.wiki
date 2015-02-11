@@ -19,6 +19,7 @@ See further below for Detailed Instructions including locations of important fil
 ## How to process appeals
 
 1. Use `appeal a2 projanen` to grab projanen's most recent submission.  They must have submitted it.
+1. Regrade the new .rkt file and mark new grade on their paper, and ...
 1. Change their grade in the appropriate .csv file.  See `make-csv` below.  Their lab section is indicated on their printed paper.  If you can't find their grade, or if the paper says Unknown, please find out which .csv file to put them in.
 1. Use `grade a2 projanen` to push the new grade to the handin-server.
 
