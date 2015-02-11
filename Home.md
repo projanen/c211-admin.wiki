@@ -4,10 +4,26 @@ Welcome to the c211-admin wiki!
 
 All scripts use absolute pathnames for all important files.  So your current directory does not matter when running these.
 
+# Overview of Instructions
+
+## How to grade labs
+
+1. Fill out the .csv file
+    1. Use `make-csv lab5 D` to generate this week's .csv file automatically for you!
+    1. Replace the Z's with grades
+    1. Delete the rows for absent students
+1. Use `grade lab5 D` to push the grades out to the handin-server automatically!
+
+## How to process appeals
+
+1. Use 
+
+# Detailed Instructions
+
 ## Individual use
 
 ### `make-csv`
-Creates .csv files for your lab sections.  These are generated directly from your current pairup rosters.  So make sure your pairup roster is up to date before running this script.  All students get a default grade of Z.  In order to protect these master copies of grades, this script will not overwrite an existing .csv file.  If you want to regenerate one, you must manually delete the .csv file first.
+Creates .csv files for your lab sections.  They will appear in `~/spring/grades/csvs/lab5/D.csv`.  These are generated directly from your current pairup rosters.  So make sure your pairup roster is up to date before running this script.  All students get a default grade of Z.  In order to protect these master copies of grades, this script will not overwrite an existing .csv file.  If you want to regenerate one, you must manually delete the .csv file first.
 
 **`make-csv lab2 D`**
 Designed for lab use.  Run this script after you confirm your pairup roster and before you enter in grades.
