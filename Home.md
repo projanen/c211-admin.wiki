@@ -23,7 +23,7 @@ See further below for Detailed Instructions including locations of important fil
 
 ## How to grade homework assignments
 
-1. Use the `print` script to print the assignments one lab at a time.
+1. Use `print` to print the assignments one lab at a time.
 1. Grade by hand, and mark comments and final grade on the printed paper.
 1. Use `make-csv a4 all` to generate the .csv files and see lab grading instructions above.
 1. Use `grade a4 all` to push all grades to the handin-server.
