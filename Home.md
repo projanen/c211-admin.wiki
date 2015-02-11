@@ -99,6 +99,7 @@ _Don't use these_
 * collect-and-distribute
 
 ## Other
-These are old or one-off scripts
+These are old or one-off scripts, or scripts in progress.
 
 * attempts-only
+* autograde
