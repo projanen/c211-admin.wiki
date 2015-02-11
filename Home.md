@@ -101,5 +101,9 @@ _Don't use these_
 ## Other
 These are old or one-off scripts, or scripts in progress.
 
+_Don't use these_
+
+_Definitely Don't use these_
+
 * attempts-only
 * autograde
