@@ -11,8 +11,9 @@ See further below for Detailed Instructions including locations of important fil
 
 1. Fill out the .csv file
     1. Use `make-csv lab5 D` to generate this week's .csv file automatically for you!
-    1. Replace the Z's with grades
+    1. Open and replace the Z's with letter grades
     1. Delete the Z-grade rows for absent students
+    1. Save your changes.
 1. Use `grade lab5 D` to push the grades out to the handin-server automatically!
 
 ## How to process appeals
