@@ -5,7 +5,7 @@ Welcome to the c211-admin wiki!
 All scripts use absolute pathnames for all important files.  So your current directory does not matter when running these.
 
 # Overview of Instructions
-See [Detailed Instructions](Home.md#details) below for important details
+See [Detailed Instructions](#details) below for important details
 
 ## How to grade labs
 
