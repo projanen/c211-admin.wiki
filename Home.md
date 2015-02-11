@@ -4,7 +4,7 @@ Welcome to the c211-admin wiki!
 
 All scripts use absolute pathnames for all important files.  So your current directory does not matter when running these.
 
-# Overview of Instructions
+# Overview of Instructions (refer to detailed instructions for file locations and other options)
 
 ## How to grade labs
 
@@ -16,7 +16,17 @@ All scripts use absolute pathnames for all important files.  So your current dir
 
 ## How to process appeals
 
-1. Use 
+1. Use `appeal a2 projanen` to grab projanen's most recent submission.  They must have submitted it.
+1. Change their grade in the appropriate .csv file.  See `make-csv` below.  Their lab section is on their printed paper.
+1. Use `grade a2 projanen` to push the new grade to the handin-server.
+
+## How to grade homework assignments
+
+1. Use the `print` script to print the assignments one lab at a time.
+1. Grade by hand, and mark comments and final grade on the printed paper.
+1. Use `make-csv a4 all` to generate the .csv files and see lab grading instructions above.
+1. Use `grade a4 all` to push all grades to the handin-server.
+1. Place marked printouts in the file bin in the cabinet in LH201.
 
 # Detailed Instructions
 
@@ -53,13 +63,15 @@ Force:  will generate a folder in the handin-server if necessary, and will trans
 Retrieves the most recent submission for this assignment for the given student.  This gathers directly from the handin-server and places the .rkt file in `~/spring15/appeals`.  
 
 ### `print`
-Utilty for printing all the specified .pdf files in Lindley Hall.  It indirectly uses the pairup rosters to divide the work by section, using the one which was in effect at the time of assignment submission.
+Utility for printing all the specified .pdf files in Lindley Hall.  It indirectly uses the pairup rosters to divide the work by section, using the one which was in effect at the time of assignment submission.
+
+`BL-SOIC-L330-1` is referred to as `330-1` in the print script.
 
 **`print a2 B`**
 Print all a2 .pdf files for users in B lab to the printer in LH201.
 
 **`print a1 F 330`**
-Print a1 for F lab to the printer in LH330.
+Print a1 for F lab to the default printer in LH330.
 
 **`print a2 B 330-2`**
 Print a2 for B lab to the second printer in the LH330 suite.
@@ -69,10 +81,10 @@ Print a2 for B lab to the second printer in the LH330 suite.
 **`print a2 projanen 330`**
 
 **`print a2 projanen 330-1`**
-As above but will only print for one specified user.
+As above but will print only one student's file.
 
 ## More Explanation
-We need to explain what the output of distribute means, and what needs to be done in response to it.
+We need to explain what the output of distribute means, and what needs to be done in response to the various warning messages.
 
 ## Advanced Use
 These are intended only for cron jobs and for correcting mistakes.
